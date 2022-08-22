@@ -1,12 +1,5 @@
 <h1 align="center">Endpoints</h1>
 
----
-_O **:id** na URL representam o numero da venda ou o numero do produto_
-
----
-
-
-
 ## Products
 
 <details>
