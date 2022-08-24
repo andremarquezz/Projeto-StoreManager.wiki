@@ -24,7 +24,7 @@
 npm run test:mocha
 ```
 
-<h3 align="center">O projeto possui cobertura de 100% de acordo com o coverage</h3>
+<h3 align="center">O projeto possui cobertura de 100% de acordo com o nyc</h3>
 
 
 
